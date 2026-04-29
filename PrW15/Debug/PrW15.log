@@ -1,0 +1,5 @@
+﻿  main.cpp
+D:\к\Теорія ймовірності\Практичне заняття №15\PrW15\PrW15\main.cpp(155,13): warning C4566: character represented by universal-character-name '\u0304' cannot be represented in the current code page (1251)
+  PrW15.vcxproj -> D:\к\Теорія ймовірності\Практичне заняття №15\PrW15\Debug\PrW15.exe
+  'pwsh.exe' is not recognized as an internal or external command,
+  operable program or batch file.
